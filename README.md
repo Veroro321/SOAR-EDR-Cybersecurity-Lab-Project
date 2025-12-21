@@ -1,6 +1,5 @@
 # SOAR + EDR Cybersecurity Lab Project
-
-![Project Banner](screenshots/banner.png)
+<img width="1200" height="627" alt="limacharlie-min" src="https://github.com/user-attachments/assets/12ac1882-d7a4-4a48-adf9-70a4d57ffeff" />
 
 ## Overview
 
