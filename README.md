@@ -28,7 +28,7 @@ It simulates a real-world enterprise environment, collecting endpoint telemetry,
 
 ## Lab Architecture
 
-![Architecture Diagram](screenshots/architecture.png)
+<img width="541" height="663" alt="image" src="https://github.com/user-attachments/assets/1824f39d-a01f-4ff2-b950-20a37044279c" />
 
 - **VM1 – Windows Server / Windows 10 Client:** LimaCharlie agent installed
 - **VM2 – Linux Server:** Tines workflows configured for automated response
